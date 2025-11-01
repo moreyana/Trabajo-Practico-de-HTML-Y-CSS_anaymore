@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+     <header>
+        <nav>
+            <ul class="menu">
+                <li><a href="">¡Bienvenido a nuestra página web!</a></li>
+                <li><a href="">Plataforma virtual para los alumnos</a></li>
+                <li><a href="">Medios y formas de pago</a></li>
+            </ul>
+        </nav>
+     </header>
+     <main>
+<div class="imagenes">
+    <div>
+        <img src="4f8503_d0aacff0595ca1e4e30d32d662ec975e.avif" width="600" height="400" alt="No se puede mostrar la imagen">
+            <p>
+                ¿Por qué el Colegio Rosario es tu mejor opción?
+                Contamos con nivel Incial, Primario, Secundario y Terciario. Porfesores
+                prestigiosos e infraestructura útil para los estudiantes. Dentro del 
+                colegio tenemos salas de computación, bibilioteca, y lugares como la 
+                preceptoría o la dirección donde los alumnos pueden buscar ayuda.
+            </p>
+    </div>
+    <div>
+            <img src="colegiorosario.avif" width="600" height="400" alt="No se puede mostrar la imagen">
+            <p>
+                Nos especializamos en Humanidades con un gran refuerzo de informática
+                y computación. Estudio en informática a través de materias como
+                tecnología I Y II, audiovisuales en III e informática en IV Y V año.
+            </p>
+    </div>
+    <div>
+            <img src="colegiorosarioestetik.avif" width="600" height="400" alt="No se puede mostrar la imagen">
+            <p>
+                Insripciones hasta febrero inclusive del 2026, ¡Reserva tu entrevista con el director!
+            </p>
+    </div>
+</div> 
+
+<div class="Linkgoogle">
+    <a href="https://maps.app.goo.gl/XzrVgt6pqKCitEx6A" target="_blank">
+        Click aqui para ingresar al link de ubicación en Google Maps!
+    </a>
+</div>
+
+<div class="h">
+    <h1>INFORMACIÓN SOBRE EL COLEGIO ROSARIO</h1>
+    <h2>1---Materias de cada año de secundaria</h2>
+    <h3>a-primer año</h3>
+    <h3>b-segundo año</h3>
+    <h3>c-tercer año</h3>
+    <h3>d-cuarto año</h3>
+    <h3>e-quinto año</h3>
+    <h2>2---Plan de estudio de las materias principales de secundaria</h2>
+    <h3>a-Lengua y literatura</h3>
+    <h3>b-Matemática</h3>
+    <h3>c-Todas las variables de Cs sociales (sociología, Ciudadanía y participación, etc)</h3>
+    <h3>d-Todas las variables de Cs naturales (Fisicoquímica, biología, química, etc)</h3>
+    <h3>e-Todas las variables de Computación (Audiovisuales, informática, tecnologia, etc)</h3>
+</div>
+
+     <footer>
+         <ul class="footer">
+                <li><a href="">Para más información comunicate con nosotros :D</a></li>
+                <li><a href="">¡Gracias por elegirnos!</a></li>
+                <li><a href="">Inscripciones abiertas.</a></li>
+            </ul>
+     </footer>
+</body>
+</html>
